@@ -2,6 +2,6 @@
   "status": "down",
   "expiry_checked": "2026-12-23",
   "since": "2026-12-23T15:22:10.694546+00:00",
-  "last_alert": "2026-12-23T15:22:10.694546+00:00",
-  "last_error": "• https://septik-tmn.ru/ — нет ответа (timed out).\n• https://septik-tmn.ru/catalog/ — нет ответа (timed out)."
+  "last_alert": "2026-12-23T20:50:04.750293+00:00",
+  "last_error": "• Хостинг не отвечает: нет соединения с сервером 45.130.41.3:443 (timed out)."
 }

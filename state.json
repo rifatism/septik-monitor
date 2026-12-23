@@ -1,7 +1,4 @@
 {
-  "status": "down",
-  "expiry_checked": "2026-12-23",
-  "since": "2026-12-23T01:34:42.470689+00:00",
-  "last_alert": "2026-12-23T01:34:42.470689+00:00",
-  "last_error": "• https://septik-tmn.ru/catalog/ — страница грузится 21 сек (порог 15)."
+  "status": "up",
+  "expiry_checked": "2026-12-23"
 }
